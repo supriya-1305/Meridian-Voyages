@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Voyages — Tour Booking & Invoice Manager",
+  "description": "Travel Agency Tour Package Booking & Invoice Manager with SQLite persistence, regex validation, itemized invoicing, and Python Tkinter lab deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

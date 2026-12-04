@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+[data-theme="coral"] {
+  --bg-canvas: #f2a49b;
+  --bg-sidebar: #f6b6ae;
+  --bg-topbar: #f6b6ae;
+  --bg-surface: #fff7f6;
+  --bg-input: #ffffff;
+  --bg-subtle: #fbe0dd;
+  --bg-row-hover: #fcece9;
+  --bg-row-selected: #d9f2f3;
+  --border-color: #e08c82;
+  --border-subtle: #f2c5bf;
+  --text-primary: #1e1413;
+  --text-secondary: #543936;
+  --text-muted: #6e4b47;
+  --accent: #039196;
+  --accent-hover: #027a7e;
+  --accent-text: #027478;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #020617;
+  --bg-sidebar: #0f172a;
+  --bg-topbar: #0f172a;
+  --bg-surface: #0f172a;
+  --bg-input: #020617;
+  --bg-subtle: #1e293b;
+  --bg-row-hover: #1e293b;
+  --bg-row-selected: #083344;
+  --border-color: #1e293b;
+  --border-subtle: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #039196;
+  --accent-hover: #04a6ac;
+  --accent-text: #2dd4bf;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f8fafc;
+  --bg-sidebar: #ffffff;
+  --bg-topbar: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-input: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-row-hover: #f8fafc;
+  --bg-row-selected: #e6f7f7;
+  --border-color: #e2e8f0;
+  --border-subtle: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #039196;
+  --accent-hover: #027a7e;
+  --accent-text: #027478;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .print-container {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}
