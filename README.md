@@ -1,20 +1,102 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Meridian Voyages – Travel Agency Management System
 
-# Run and deploy your AI Studio app
+**MCA III Semester | Python Programming Mini Project**
 
-This contains everything you need to run your app locally.
+## Project Overview
 
-View your app in AI Studio: https://ai.studio/apps/3fc7eb38-6e8a-4e65-ac72-9db74c363728
+Meridian Voyages is a Travel Agency Tour Package Booking and Invoice Management System developed as an academic mini project.
 
-## Run Locally
+The application helps manage travel packages, customer information, tour bookings, fare calculations, payment details, and invoice generation through a user-friendly interface.
 
-**Prerequisites:**  Node.js
+The main objective of this project is to demonstrate Python GUI development, database connectivity, SQL operations, and input validation in a practical application.
 
+## Project Objectives
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Develop a user-friendly travel agency management application.
+- Manage tour packages and customer information.
+- Create and maintain travel bookings.
+- Calculate package fares and payment balances automatically.
+- Generate detailed travel invoices.
+- Store and retrieve information using an SQLite database.
+- Implement secure database operations and input validation.
+
+## Main Modules
+
+### 1. Bookings & Fare Desk
+- Create new tour bookings.
+- Select destinations and registered customers.
+- Choose hotel ratings and travel dates.
+- Manage adult and child travellers.
+- Select additional services such as flight and visa assistance.
+- Calculate total fare, GST, advance payment, and balance payable.
+
+### 2. Invoice Studio
+- Generate detailed tour package invoices.
+- Display customer and booking information.
+- Calculate applicable GST.
+- Display total fare, advance paid, and remaining balance.
+- Export receipts and print or save invoices as PDF.
+
+### 3. Tour Packages
+- Add new tour packages.
+- View available destinations.
+- Manage package duration and base prices.
+- Maintain package highlights.
+
+### 4. Customers Directory
+- Register new customers.
+- Store contact and passport information.
+- View customer records.
+- Update and delete customer details.
+
+### 5. Python & SQLite Database
+- Manage relational database records.
+- Store package, customer, and booking information.
+- Demonstrate database schema and relationships.
+- Provide Python source code and SQLite database deliverables.
+
+## Technologies Used
+
+- **Programming Language:** Python
+- **GUI Development:** Tkinter and ttk
+- **Database:** SQLite3
+- **Database Operations:** SQL
+- **Frontend Technologies:** HTML, CSS, JavaScript
+- **Development Tools:** Visual Studio Code, Git and GitHub
+
+## Database Design
+
+The database contains three main relational tables:
+
+| Table | Purpose |
+|---|---|
+| packages | Stores tour package details |
+| customers | Stores customer information |
+| bookings | Stores booking and payment details |
+
+Primary Keys and Foreign Keys are used to maintain relationships between the tables.
+
+## Python Concepts Implemented
+
+- Functions and modular programming
+- Tkinter GUI widgets
+- Event-driven programming
+- SQLite database connectivity
+- CRUD operations (Create, Read, Update, Delete)
+- Parameterized SQL queries
+- Input validation
+- Exception handling
+- Messagebox alerts
+- Automatic fare calculations
+
+## Application Screenshots
+
+Screenshots of the application can be added here to demonstrate the different modules and their functionality.
+
+## Project Outcome
+
+The project demonstrates the practical implementation of a travel agency management system using Python and database connectivity.
+
+It combines customer management, tour package management, booking operations, fare calculations, and invoice generation in one application.
+
+**Project Title:** Meridian Voyages – Travel Agency Tour Package Booking and Invoice Manager
