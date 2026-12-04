@@ -93,7 +93,6 @@ Primary Keys and Foreign Keys are used to maintain relationships between the tab
 
 <img width="1470" height="956" alt="Screenshot 2026-11-29 at 11 08 19 AM" src="https://github.com/user-attachments/assets/958b28c7-fa73-4cbd-8fcb-0904fa042b8b" />
 <img width="1470" height="956" alt="Screenshot 2026-11-29 at 11 08 25 AM" src="https://github.com/user-attachments/assets/08df0431-0a00-42c6-aa62-a03f67e43620" />
-<img width="1470" height="956" alt="Screenshot 2026-11-29 at 11 08 29 AM" src="https://github.com/user-attachments/assets/882f7445-6732-4689-bbf3-311edb8cd9ef" />
 
 ## Project Outcome
 
